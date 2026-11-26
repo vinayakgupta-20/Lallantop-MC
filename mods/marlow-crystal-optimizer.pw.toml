@@ -1,0 +1,13 @@
+name = "Marlow's Crystal Optimizer"
+filename = "marlows-crystal-optimizer-2.0.0+mc1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ozpC8eDC/versions/Wzw6RsOc/marlows-crystal-optimizer-2.0.0%2Bmc1.21.11.jar"
+hash-format = "sha512"
+hash = "7a5590d3ceaebec3b8155afb0ef48e277a2aa987e8503bc2aa78ad7993dc43bc8334c8a09cc9cd54277a34ca771347c090531f242f9036048d17b7b82b6b5747"
+
+[update]
+[update.modrinth]
+mod-id = "ozpC8eDC"
+version = "Wzw6RsOc"
