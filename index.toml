@@ -329,3 +329,8 @@ metafile = true
 file = "resourcepacks/weskersons-torches.pw.toml"
 hash = "2956863fb1cf4743e8d5d036359eb6f43b79f8f78173db85e8a24e0eecb160b4"
 metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
+metafile = true
