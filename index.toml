@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "ca3ae2608987185814c118388f28057f729d866ee1abbc97f3650141d213fa35"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "b72d00d529ec694ae354b73f6b36d4ec2b830c60c05cc31f46d00ac7ddf8a26b"
 metafile = true
@@ -21,6 +26,11 @@ hash = "a5f67311e64ea67e8097c1fdd4d20cf11e1c5236334b5becabad7dabdae975db"
 metafile = true
 
 [[files]]
+file = "mods/combat-hitboxes.pw.toml"
+hash = "f0e9f378e6e1efc4e3c18436ec2d8d1e6e93445d3f5e4976d3f48a2917ea9c9c"
+metafile = true
+
+[[files]]
 file = "mods/complete-shield-fixes.pw.toml"
 hash = "e1cb823d8259338a80021c6d98971e0c287e27042dc83d30ff9b0d5f398edfa6"
 metafile = true
@@ -28,6 +38,16 @@ metafile = true
 [[files]]
 file = "mods/consumableoptimizer.pw.toml"
 hash = "8a45a4fd0d0c8e9e0c4a80b7ec80822ea2396d5dc3acd25cc249a1496f56f1fc"
+metafile = true
+
+[[files]]
+file = "mods/crosshair-addons-public.pw.toml"
+hash = "af1d05c9f7f218ccc014257f74b93ce5278573598de1c8c3c28a5b2c6336349a"
+metafile = true
+
+[[files]]
+file = "mods/effecttimerplus.pw.toml"
+hash = "c6c5f23d3919a57cdd367859b1fb085b80f1e20a00651ee9119ed07c29d2684c"
 metafile = true
 
 [[files]]
@@ -76,6 +96,11 @@ hash = "db026db2e6fb5b7f395646f39ccd40ed9b2937bf43e531335e103fcdae3b896c"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "85b7612aaf49e6c2eac33697e6d909f2e94adadc50d0bc706d9a552a0ac95d51"
+metafile = true
+
+[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "e4b9192ce7f54715dde7eb682ebab23aaaac10658b1bd08ba553a5f99b0124d1"
 metafile = true
@@ -83,6 +108,16 @@ metafile = true
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "3750aa5e0f26b0a27ccd97ca1bdd38d05607789d24320e4837a8c128428eb070"
+metafile = true
+
+[[files]]
+file = "mods/shield-statuses.pw.toml"
+hash = "1e29df1895cd77f339a381543411cccbf7eee27cb344c89f44918847445d491e"
+metafile = true
+
+[[files]]
+file = "mods/simple-armor-hud.pw.toml"
+hash = "66d01b2da658c36c54c6f2d2d699666946b61bba4108285cf94d1396d06824ec"
 metafile = true
 
 [[files]]
@@ -103,4 +138,9 @@ metafile = true
 [[files]]
 file = "mods/walksylib.pw.toml"
 hash = "c45c4967e1dde91b69ef751ddbc5fb6d4fcb97d9beb5fc93174c1935790db31f"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "1113d43c39a9866252a83ee50d16aa3ce6fcf749acd84d58b05ca09eba4d187b"
 metafile = true
