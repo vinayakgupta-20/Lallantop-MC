@@ -1,0 +1,13 @@
+name = "BactroMod"
+filename = "bactromod-3.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2Ok6dkOD/versions/kJoTy4V3/bactromod-3.5.jar"
+hash-format = "sha512"
+hash = "ee7cc4c27fa5abb66f68b030eca8ffb24eb31716d5aa97e06a23e4b45962c0be9edd2b2fdb29420140ec388c09fc2a27cf5029841c1dfe9117be59cbb5926606"
+
+[update]
+[update.modrinth]
+mod-id = "2Ok6dkOD"
+version = "kJoTy4V3"

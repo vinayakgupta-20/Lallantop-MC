@@ -1,0 +1,13 @@
+name = "Map Distance Fix"
+filename = "mapdistancefix-fabric-1.1.1+mc1.21-1.21.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/51BNNAng/versions/JgekedTR/mapdistancefix-fabric-1.1.1%2Bmc1.21-1.21.11.jar"
+hash-format = "sha512"
+hash = "4e7609346c746135af9c1f9c688c4c867817719427a8d472373042e9406f78824fae73dc93249167083b2b85e38b74f0d27834d0df666c5fb62598b9ff93a0c7"
+
+[update]
+[update.modrinth]
+mod-id = "51BNNAng"
+version = "JgekedTR"

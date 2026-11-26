@@ -1,0 +1,13 @@
+name = "Better Tab"
+filename = "bettertab-2.1.5+1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OSMu7zRz/versions/ZXC4wTzw/bettertab-2.1.5%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "82d772d5009b4f09e1defdbdf451eb001d0fa0def67d8244698b94d10e2ede49b9e1f159f3355136ac5d360890bea6cf957ad1b9c0575edd8fa7c4ce1a5356fc"
+
+[update]
+[update.modrinth]
+mod-id = "OSMu7zRz"
+version = "ZXC4wTzw"

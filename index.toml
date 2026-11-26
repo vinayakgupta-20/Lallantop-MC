@@ -6,6 +6,11 @@ hash = "ca3ae2608987185814c118388f28057f729d866ee1abbc97f3650141d213fa35"
 metafile = true
 
 [[files]]
+file = "mods/bactromod.pw.toml"
+hash = "fdefbc3d092f75d8f576c61199f01ba535d416ada4871e1c37bc7b707e401cc3"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "b72d00d529ec694ae354b73f6b36d4ec2b830c60c05cc31f46d00ac7ddf8a26b"
 metafile = true
@@ -16,6 +21,16 @@ hash = "b4cd1e372388fadea8346cb3e83ba043bbbb722d139d3ac4e56849c0bb46aade"
 metafile = true
 
 [[files]]
+file = "mods/bettertab.pw.toml"
+hash = "de4db51be231b6eec9e6f79271ad525a8d78762e35906de1c51aa8896c6c0f13"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-inspector.pw.toml"
+hash = "c383bd1ffc6aeb2d5dca264f6a1840c0211168a9db74c11118abb5a8c5a2810b"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "a06ef129798265e0d7249426fb0ed5c506725b0460dc3dfdb975b8978480895e"
 metafile = true
@@ -23,6 +38,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "a5f67311e64ea67e8097c1fdd4d20cf11e1c5236334b5becabad7dabdae975db"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "eb7903d345e8f8131561fc51bfd702ddd355c675661921af08e9d8499e7a8d7c"
 metafile = true
 
 [[files]]
@@ -38,6 +58,16 @@ metafile = true
 [[files]]
 file = "mods/consumableoptimizer.pw.toml"
 hash = "8a45a4fd0d0c8e9e0c4a80b7ec80822ea2396d5dc3acd25cc249a1496f56f1fc"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "d53b229a5588d33a8dac8682cba4371b22b2cbe2541c7129506cfbd44daaf6f8"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "d8e2eb843f684b6abe48010c4ebf3e1300bd0fe9a4132e2744757d850171f4b7"
 metafile = true
 
 [[files]]
@@ -61,8 +91,18 @@ hash = "0c2a00cdbcf84f32ed8c6232e94cadb586bf1280d6b922818db808c16c6d8a77"
 metafile = true
 
 [[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "816b735b2ad505476201800a99f527e61b392b712b9d20ca9edcce05f412fe87"
+metafile = true
+
+[[files]]
+file = "mods/fwa.pw.toml"
+hash = "59f875af05805813015351c6ba4103c38cb03d484905928967577f56e5a561c7"
 metafile = true
 
 [[files]]
@@ -81,8 +121,18 @@ hash = "8f6e0157b42ba668c0ba9aa7eff94b3b91a8f58bcd357e574d70a7b160d4337c"
 metafile = true
 
 [[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "71255e25b05b6529d6a2873e4db079b7b6541f58a78d872bc19478afcb0ffd1c"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "8c7aec9e376eb3f10da62109594e1ac6b7bc92da8e9c080f8f8f5a736051f339"
+metafile = true
+
+[[files]]
+file = "mods/map-distance-fix.pw.toml"
+hash = "160d6c22c76bd6c0f2d1fc59991d22162099a9eb390a2f27b9d2c8f35331f7fe"
 metafile = true
 
 [[files]]
@@ -101,8 +151,33 @@ hash = "85b7612aaf49e6c2eac33697e6d909f2e94adadc50d0bc706d9a552a0ac95d51"
 metafile = true
 
 [[files]]
+file = "mods/morechathistory.pw.toml"
+hash = "096bce1d87ff7f759d07ae6501043c5d2db1bcdffb5ea566425843f12ff8e348"
+metafile = true
+
+[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "e4b9192ce7f54715dde7eb682ebab23aaaac10658b1bd08ba553a5f99b0124d1"
+metafile = true
+
+[[files]]
+file = "mods/no-resource-pack-warnings.pw.toml"
+hash = "d762a3e4156c8ce27be1fca0c8a1c095cfd29d321885eda24353a351ec1d9c80"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "956d704def3ad330245d1f25a62b06a1200dbd3559eae43b06e8b70ae51a2b17"
+metafile = true
+
+[[files]]
+file = "mods/notenoughcrashes.pw.toml"
+hash = "772dfab5c9623199bf2438c5e8d836f0fc480c33d9f4517759074c69cdcbe89e"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "30d23463eaea59717dae5c8fb84ed14cf9debc6595ec6c7090ade2631d17a5ff"
 metafile = true
 
 [[files]]
@@ -111,13 +186,63 @@ hash = "3750aa5e0f26b0a27ccd97ca1bdd38d05607789d24320e4837a8c128428eb070"
 metafile = true
 
 [[files]]
+file = "mods/paginatedadvancements.pw.toml"
+hash = "f8231b6ff29c1ff27d5acd191929609e98706c498abe61369db53554b0638548"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "75a158dfb967e78341deb566df52725e412bc7ed228a0e9b98e3ec942df0ff0b"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "ab6def9d98d3f5bf12f78845bdb770a19d5ca590c571e60184e537ffa14dcbee"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "4e2db1332578f5a5f3c2286f088d784e458cd6c816d6e7f9ca7080ba42cf9b62"
+metafile = true
+
+[[files]]
+file = "mods/replaymod.pw.toml"
+hash = "7c054736e7ca81657ec4bb23097c4c66d2f2870dfe1793a40fd41f9d908b5094"
+metafile = true
+
+[[files]]
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "85a5ed322f547de3413ed6944f2a09ab53abb6db323f00c42ee13c6e2f391fb4"
+metafile = true
+
+[[files]]
+file = "mods/screenshot-viewer.pw.toml"
+hash = "f6581570660de49c7f5dedf949332869017997957cacb906925aadc5779f6eed"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "a17a9c598d984e4ff28d0945dd0e8bf94b3125b1d669226b4ad736543dacef3f"
+metafile = true
+
+[[files]]
 file = "mods/shield-statuses.pw.toml"
 hash = "1e29df1895cd77f339a381543411cccbf7eee27cb344c89f44918847445d491e"
 metafile = true
 
 [[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "b6bfc77087bc686cf7b9db7ab49150e39d11e32fd2b54dc28e90711f470708c4"
+metafile = true
+
+[[files]]
 file = "mods/simple-armor-hud.pw.toml"
 hash = "66d01b2da658c36c54c6f2d2d699666946b61bba4108285cf94d1396d06824ec"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f388de17cb0abf1fe6d64b89c03914cbbe60327c6eb8eddc144ebb94a2c52fbb"
 metafile = true
 
 [[files]]
@@ -136,6 +261,11 @@ hash = "605d4ac82209c93741fae80b5bc07cae82be0c348187aeb30cbba4809eb88268"
 metafile = true
 
 [[files]]
+file = "mods/superflat-world-no-slimes.pw.toml"
+hash = "4ee3c950d92d885a9bc9ba60bba898a07b3f04b9539479e02c7e4e7ea792d352"
+metafile = true
+
+[[files]]
 file = "mods/walksylib.pw.toml"
 hash = "c45c4967e1dde91b69ef751ddbc5fb6d4fcb97d9beb5fc93174c1935790db31f"
 metafile = true
@@ -143,4 +273,9 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "1113d43c39a9866252a83ee50d16aa3ce6fcf749acd84d58b05ca09eba4d187b"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "0d3405e537262b4afe76df6c9a884d1a7acbf5b6152109f4cc14b76a3551af7b"
 metafile = true
