@@ -1,0 +1,13 @@
+name = "Sprint Indicator"
+filename = "sprintindicator-1.5.0+1.21.6.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KKLrfZbI/versions/oSG7QTVn/sprintindicator-1.5.0%2B1.21.6.jar"
+hash-format = "sha512"
+hash = "54a2b6a2e75d251fcb63c4edbdbe62320467b85b4e4d2d5afaa8d9873a6d11e48a1aaeeff451e4440a228c70c67e9286a32667fbc3c009c353d624f8a9ec124e"
+
+[update]
+[update.modrinth]
+mod-id = "KKLrfZbI"
+version = "oSG7QTVn"
