@@ -1,0 +1,13 @@
+name = "Small Held Items"
+filename = "! §3§6Small Held Items v2.1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zJqtIRfZ/versions/7PM2UF4J/%21%20%C2%A73%C2%A76Small%20Held%20Items%20v2.1.1.zip"
+hash-format = "sha512"
+hash = "8c2fb9513d5730a8c6cfb540c5386f395682ec25b4838612a5a218f88832fb081a4f8e564e13795f8dc80eb586cc9647d2ff2ee272c326ef088805d875afd2ba"
+
+[update]
+[update.modrinth]
+mod-id = "zJqtIRfZ"
+version = "7PM2UF4J"

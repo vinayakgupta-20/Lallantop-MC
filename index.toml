@@ -279,3 +279,53 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "0d3405e537262b4afe76df6c9a884d1a7acbf5b6152109f4cc14b76a3551af7b"
 metafile = true
+
+[[files]]
+file = "resourcepacks/cobweb-outline.pw.toml"
+hash = "7f00137ccda1b2e296a7669c632aed0f159d980e6800372e353aabc437882098"
+metafile = true
+
+[[files]]
+file = "resourcepacks/default-dark-mode.pw.toml"
+hash = "48778fd93fee7e0f452548a6aa8d8533bf6d69d12a4a3d97a8f6db846f0738d8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enchanted-books-re-covered.pw.toml"
+hash = "72cc6ee0c065ccd734d43f268efd30acf265fa415965ca7998e7a09d5959de8d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-player-extension.pw.toml"
+hash = "2e1a6866e4366cebe200dcf71ab52923b7653f76dc48741b93411ee3bf77372a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-fire-one-pixel.pw.toml"
+hash = "9ddd6103a619418e8ca4c3dd1309e604af027fe5f5d70f6db70177700995ce68"
+metafile = true
+
+[[files]]
+file = "resourcepacks/slightly-improved-font.pw.toml"
+hash = "4a398f98def6d9bafed27b9c7b89f45994bebbb0da79b7bbebeee04efbcd7f3b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/small-held-items.pw.toml"
+hash = "7cbe32929d0470f7514c1b059fa7b1754529b4e9274b3c7517b9f5de1f35f958"
+metafile = true
+
+[[files]]
+file = "resourcepacks/visual-armor-trims.pw.toml"
+hash = "c0a701c874a74e6d47a235992019999b988eb57b6ca3f129f46fcec039eddc72"
+metafile = true
+
+[[files]]
+file = "resourcepacks/weskersons-torches.pw.toml"
+hash = "2956863fb1cf4743e8d5d036359eb6f43b79f8f78173db85e8a24e0eecb160b4"
+metafile = true
