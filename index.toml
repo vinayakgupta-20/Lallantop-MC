@@ -81,8 +81,18 @@ hash = "c6c5f23d3919a57cdd367859b1fb085b80f1e20a00651ee9119ed07c29d2684c"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "bcdef89fa1ed3b700771e193f64cb0bbfb380111f135b8283dd2d01e2b06601f"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "9bd274068b4702ef9cb866bbfd7868f750ca0893853c3e7ac33234d46f6f2ce6"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "4b0ba38e8e97d57f613f2ca587ee76269d32d09436d189c55c09b739538e4b4c"
 metafile = true
 
 [[files]]
