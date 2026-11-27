@@ -31,6 +31,11 @@ hash = "c383bd1ffc6aeb2d5dca264f6a1840c0211168a9db74c11118abb5a8c5a2810b"
 metafile = true
 
 [[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "91c67950b3beef76f9bdafd66a6f52ee2f66b7c942e124fd5c408cff02e8f4ae"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "a06ef129798265e0d7249426fb0ed5c506725b0460dc3dfdb975b8978480895e"
 metafile = true
@@ -268,11 +273,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "605d4ac82209c93741fae80b5bc07cae82be0c348187aeb30cbba4809eb88268"
-metafile = true
-
-[[files]]
-file = "mods/sprint-indicator.pw.toml"
-hash = "ded0bd6a874b5a716cdfba48e99f59aeff77875405173f1e0d339f1b12575289"
 metafile = true
 
 [[files]]
