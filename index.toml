@@ -1,6 +1,81 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/appleskin.json5"
+hash = "b6c99dcae9f2221022db7476f2148c126ed871e3c976e62c3f98784081b35dc0"
+preserve = true
+
+[[files]]
+file = "config/armorhud.properties"
+hash = "3cbae36080c130dd1bd942ccc1095b8c328ad17ac7a6a40f40c8b8fb25b99626"
+preserve = true
+
+[[files]]
+file = "config/bactromod.json"
+hash = "db116814f13927f00f6e0ede85a41cc62670d2caa10533479b23f867893ebc5c"
+preserve = true
+
+[[files]]
+file = "config/bettertab.json"
+hash = "07eb18cc53fe39996bb0ffdcbd78251fd48d2325134f58401332805add34871f"
+preserve = true
+
+[[files]]
+file = "config/combat-hitboxes.json"
+hash = "244851accce365ef4c71257e3fcc69c0cf11f58babacc353e0d0dece6454928a"
+preserve = true
+
+[[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+preserve = true
+
+[[files]]
+file = "config/iris.properties"
+hash = "259c49dcf91ad30e03cb53c53651913d8c225209204029a44a5ed8cb66d9b4c1"
+preserve = true
+
+[[files]]
+file = "config/lambdynlights.toml"
+hash = "c90120d753d27342a0d27a76916b314ebff34790d09112e259a13816f25e9249"
+preserve = true
+
+[[files]]
+file = "config/resourcepackoverrides.json"
+hash = "3c62c6e009f24024d6852284b6ed1cb8e5d7a8f9f07d5b6beb6670e652699ca7"
+preserve = true
+
+[[files]]
+file = "config/shieldstatus.json"
+hash = "047b41fafdd96167bbb439738107abdc5afd9032535d09d174d9cc9424792691"
+preserve = true
+
+[[files]]
+file = "config/smoothscroll.json"
+hash = "93f7e3ded291b5c8ba40c4eca568ee7ef44939e972a615e0878b28b4fb41247f"
+preserve = true
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "b2e57fb240d03fa711a065c8659689cfa72b31a684ebffacda9808860a89fbaa"
+preserve = true
+
+[[files]]
+file = "config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
+preserve = true
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+preserve = true
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "8c956cb5d325486374d15a569d4a7818128cd3185cec68d49a57a5f1df8cf4b9"
+preserve = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ca3ae2608987185814c118388f28057f729d866ee1abbc97f3650141d213fa35"
 metafile = true
@@ -294,81 +369,6 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "0d3405e537262b4afe76df6c9a884d1a7acbf5b6152109f4cc14b76a3551af7b"
 metafile = true
-
-[[files]]
-file = "overrides/config/appleskin.json5"
-hash = "b6c99dcae9f2221022db7476f2148c126ed871e3c976e62c3f98784081b35dc0"
-preserve = true
-
-[[files]]
-file = "overrides/config/armorhud.properties"
-hash = "3cbae36080c130dd1bd942ccc1095b8c328ad17ac7a6a40f40c8b8fb25b99626"
-preserve = true
-
-[[files]]
-file = "overrides/config/bactromod.json"
-hash = "db116814f13927f00f6e0ede85a41cc62670d2caa10533479b23f867893ebc5c"
-preserve = true
-
-[[files]]
-file = "overrides/config/bettertab.json"
-hash = "07eb18cc53fe39996bb0ffdcbd78251fd48d2325134f58401332805add34871f"
-preserve = true
-
-[[files]]
-file = "overrides/config/combat-hitboxes.json"
-hash = "244851accce365ef4c71257e3fcc69c0cf11f58babacc353e0d0dece6454928a"
-preserve = true
-
-[[files]]
-file = "overrides/config/iris-excluded.json"
-hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
-preserve = true
-
-[[files]]
-file = "overrides/config/iris.properties"
-hash = "259c49dcf91ad30e03cb53c53651913d8c225209204029a44a5ed8cb66d9b4c1"
-preserve = true
-
-[[files]]
-file = "overrides/config/lambdynlights.toml"
-hash = "c90120d753d27342a0d27a76916b314ebff34790d09112e259a13816f25e9249"
-preserve = true
-
-[[files]]
-file = "overrides/config/resourcepackoverrides.json"
-hash = "3c62c6e009f24024d6852284b6ed1cb8e5d7a8f9f07d5b6beb6670e652699ca7"
-preserve = true
-
-[[files]]
-file = "overrides/config/shieldstatus.json"
-hash = "047b41fafdd96167bbb439738107abdc5afd9032535d09d174d9cc9424792691"
-preserve = true
-
-[[files]]
-file = "overrides/config/smoothscroll.json"
-hash = "93f7e3ded291b5c8ba40c4eca568ee7ef44939e972a615e0878b28b4fb41247f"
-preserve = true
-
-[[files]]
-file = "overrides/config/sodium-extra-options.json"
-hash = "b2e57fb240d03fa711a065c8659689cfa72b31a684ebffacda9808860a89fbaa"
-preserve = true
-
-[[files]]
-file = "overrides/config/sodium-extra.properties"
-hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
-preserve = true
-
-[[files]]
-file = "overrides/config/sodium-mixins.properties"
-hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
-preserve = true
-
-[[files]]
-file = "overrides/config/sodium-options.json"
-hash = "8c956cb5d325486374d15a569d4a7818128cd3185cec68d49a57a5f1df8cf4b9"
-preserve = true
 
 [[files]]
 file = "resourcepacks/cobweb-outline.pw.toml"
