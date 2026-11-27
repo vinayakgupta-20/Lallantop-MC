@@ -1,0 +1,15 @@
+{
+  "gammaMultiplier": 6,
+  "pumpkinBlur": false,
+  "fireOffset": -25,
+  "shieldOffset": 0,
+  "blindnessFog": false,
+  "darknessFog": false,
+  "lavaFog": false,
+  "powderSnowFog": false,
+  "waterFog": false,
+  "atmosphericFog": false,
+  "showMapWhileInBoat": true,
+  "fixShieldRiptideTrident": true,
+  "darkWindowBorders": true
+}

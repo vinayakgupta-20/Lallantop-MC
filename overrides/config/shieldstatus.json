@@ -1,0 +1,120 @@
+{
+  "format": 2,
+  "categories": {
+    "General": {
+      "groups": {
+        "Preview": {
+          "expanded": true,
+          "options": {}
+        },
+        "General": {
+          "expanded": true,
+          "options": {
+            "Mod Enabled": true,
+            "Shown Players": "ALL"
+          }
+        },
+        "Appearance": {
+          "expanded": true,
+          "options": {
+            "Interpolate Shield Color": false,
+            "Grayscale Shield Texture": false
+          }
+        },
+        "Enabled \u0026 Disabled": {
+          "expanded": true,
+          "options": {
+            "Custom Enabled Shield Color": false,
+            "Enabled Color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 255,
+              "value": -16711936,
+              "hue": 0.33333334,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Custom Disabled Shield Color": true,
+            "Disabled Color": {
+              "r": 255,
+              "g": 0,
+              "b": 0,
+              "a": 255,
+              "value": -65536,
+              "hue": 0.0,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            }
+          }
+        },
+        "Rising \u0026 Active": {
+          "expanded": true,
+          "options": {
+            "Custom Rising Shield Color": false,
+            "Rising Color": {
+              "r": 255,
+              "g": 255,
+              "b": 0,
+              "a": 255,
+              "value": -256,
+              "hue": 0.16666667,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            },
+            "Custom Active Shield Color": false,
+            "Active Color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 255,
+              "value": -16711936,
+              "hue": 0.33333334,
+              "saturation": 1.0,
+              "brightness": 1.0,
+              "rainbow": false,
+              "rainbowSpeed": 5,
+              "pulse": false,
+              "pulseSpeed": 5
+            }
+          }
+        },
+        "Textures": {
+          "expanded": true,
+          "options": {
+            "Custom Banner": true,
+            "Banner Texture": {
+              "crop": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ]
+            },
+            "Disabled Banner": false,
+            "Disabled Banner Texture": {
+              "crop": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
