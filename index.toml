@@ -41,6 +41,11 @@ hash = "c90120d753d27342a0d27a76916b314ebff34790d09112e259a13816f25e9249"
 preserve = true
 
 [[files]]
+file = "config/replaymod.json"
+hash = "da659a1ea97aeeb8f8f7f9fcfc6d3a3a0f4a802407ec0fb7bf9663bb6eae3618"
+preserve = true
+
+[[files]]
 file = "config/resourcepackoverrides.json"
 hash = "3c62c6e009f24024d6852284b6ed1cb8e5d7a8f9f07d5b6beb6670e652699ca7"
 preserve = true
