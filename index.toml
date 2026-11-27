@@ -316,6 +316,11 @@ hash = "2e1a6866e4366cebe200dcf71ab52923b7653f76dc48741b93411ee3bf77372a"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fluffy-fancy-clouds.pw.toml"
+hash = "2df7195a8a111cb47b67c5185b5ff9d186e9f266e8878e6880a7d555e30f19a3"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
 metafile = true

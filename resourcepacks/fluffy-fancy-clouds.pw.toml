@@ -1,0 +1,13 @@
+name = "Fluffy Fancy Clouds"
+filename = "Fluffy Fancy Clouds - Thinner.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xxkiDqLq/versions/9pDpx7x4/Fluffy%20Fancy%20Clouds%20-%20Thinner.zip"
+hash-format = "sha512"
+hash = "3bcad34bceb05475726760a7453dd915502e2b257186c028e828139fd0c6e42371546cf22ba9fd6c61612bc452338f7b28230d119f6e33b08b1efa9a14225d86"
+
+[update]
+[update.modrinth]
+mod-id = "xxkiDqLq"
+version = "9pDpx7x4"
