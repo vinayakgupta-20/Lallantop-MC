@@ -12,7 +12,7 @@ preserve = true
 
 [[files]]
 file = "config/bactromod.json"
-hash = "db116814f13927f00f6e0ede85a41cc62670d2caa10533479b23f867893ebc5c"
+hash = "77e28f14df951b476ccd22f5bd028c9b791cc82f124ea7973dfda7e23df03737"
 preserve = true
 
 [[files]]
