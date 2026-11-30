@@ -1,13 +1,13 @@
 name = "Fancy World Animations [FWA]"
-filename = "fwa+1.21.11-1.3.10.jar"
+filename = "fwa+1.21.11-1.3.12.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/IAzUFvS6/versions/h5r0cFzt/fwa%2B1.21.11-1.3.10.jar"
+url = "https://cdn.modrinth.com/data/IAzUFvS6/versions/QrVplPfL/fwa%2B1.21.11-1.3.12.jar"
 hash-format = "sha512"
-hash = "a27a0b77b777ae7a7decfd608b9be6aa0106a5fdbe3940c18454cae104788fab38a2c07a4110141055407d5845caea2f9ada86733ae0e84a5b946500b3f0b377"
+hash = "8da7a8f0bdf13fa5557cd82a107741968f6e499fa5927019ab157e12fa0518d7744460d010058fff0df885478ee5f8b02826409e28d31b18f128dde0ab63e3a6"
 
 [update]
 [update.modrinth]
 mod-id = "IAzUFvS6"
-version = "h5r0cFzt"
+version = "QrVplPfL"

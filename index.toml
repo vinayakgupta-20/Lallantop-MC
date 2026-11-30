@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "b72d00d529ec694ae354b73f6b36d4ec2b830c60c05cc31f46d00ac7ddf8a26b"
+hash = "86a7f983da8a5766adc8abdb986e1980dab2ece6bfe811852947dc9e82d45f9a"
 metafile = true
 
 [[files]]
@@ -167,7 +167,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "bcdef89fa1ed3b700771e193f64cb0bbfb380111f135b8283dd2d01e2b06601f"
+hash = "971754d1ee5bc65d7994b33c9fe6f9c709abba2a08b960d5848f4993e02575fe"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "4b0ba38e8e97d57f613f2ca587ee76269d32d09436d189c55c09b739538e4b4c"
+hash = "419db785ae78b6e8aac09b8e72a082dfe4be14ba86a661f3d4457e9d0e2cc9eb"
 metafile = true
 
 [[files]]
@@ -197,7 +197,7 @@ metafile = true
 
 [[files]]
 file = "mods/fwa.pw.toml"
-hash = "59f875af05805813015351c6ba4103c38cb03d484905928967577f56e5a561c7"
+hash = "552202678da8fdd57e43fbb5782e3be00dfd89ac24fc27454ccf138474adfe19"
 metafile = true
 
 [[files]]
@@ -253,11 +253,6 @@ metafile = true
 [[files]]
 file = "mods/moreculling.pw.toml"
 hash = "e4b9192ce7f54715dde7eb682ebab23aaaac10658b1bd08ba553a5f99b0124d1"
-metafile = true
-
-[[files]]
-file = "mods/no-resource-pack-warnings.pw.toml"
-hash = "d762a3e4156c8ce27be1fca0c8a1c095cfd29d321885eda24353a351ec1d9c80"
 metafile = true
 
 [[files]]
@@ -362,7 +357,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "c45c4967e1dde91b69ef751ddbc5fb6d4fcb97d9beb5fc93174c1935790db31f"
+hash = "7a728ae2e51d9835dec4256853987f6001b28f7e7ad0d468bfb2fa2377c7311f"
 metafile = true
 
 [[files]]
@@ -421,8 +416,8 @@ hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
 metafile = true
 
 [[files]]
-file = "resourcepacks/low-fire-one-pixel.pw.toml"
-hash = "9ddd6103a619418e8ca4c3dd1309e604af027fe5f5d70f6db70177700995ce68"
+file = "resourcepacks/lower-block-fire-extralow.pw.toml"
+hash = "183ce8ba28f2793cd92f6259e35861d91d96c1efb9e91a94dc450a24a47da1e0"
 metafile = true
 
 [[files]]

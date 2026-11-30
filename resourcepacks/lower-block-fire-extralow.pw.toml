@@ -1,0 +1,13 @@
+name = "Lower Block Fire - Extra Low Height"
+filename = "LowerBlockFire-ExtraLow-v1.3.0-mc1.20.2-26.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XYbAzxaC/versions/Z8d2n2Qb/LowerBlockFire-ExtraLow-v1.3.0-mc1.20.2-26.3.zip"
+hash-format = "sha512"
+hash = "79549588b4d2d3b400d185d490e9fa3e3e90436086f655e239ae3cc3f6a4ed708471e4e691bff8ca819a5491f5639dfe698b4882bcfc84e862fd9295571cc466"
+
+[update]
+[update.modrinth]
+mod-id = "XYbAzxaC"
+version = "Z8d2n2Qb"
