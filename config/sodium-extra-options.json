@@ -14,7 +14,8 @@
     "block_break": true,
     "block_breaking": true,
     "other": {
-      "minecraft:explosion": false
+      "minecraft:explosion": false,
+      "minecraft:explosion_emitter": false
     }
   },
   "detail_settings": {
@@ -69,7 +70,7 @@
     "use_adaptive_sync": false,
     "cloud_height_override": false,
     "cloud_height": 192,
-    "toasts": true,
+    "toasts": false,
     "advancement_toast": true,
     "recipe_toast": true,
     "system_toast": true,

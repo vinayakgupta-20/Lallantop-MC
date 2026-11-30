@@ -7,12 +7,12 @@ preserve = true
 
 [[files]]
 file = "config/armorhud.properties"
-hash = "3cbae36080c130dd1bd942ccc1095b8c328ad17ac7a6a40f40c8b8fb25b99626"
+hash = "b21c1a9619ceff069b8736cd611b828be4609821a9017ff4a758f7c74542b6cd"
 preserve = true
 
 [[files]]
 file = "config/bactromod.json"
-hash = "77e28f14df951b476ccd22f5bd028c9b791cc82f124ea7973dfda7e23df03737"
+hash = "c1b01ec9313b3528e5a2719617814e3fa0b0f4088ed699569ed9c679df8a5b06"
 preserve = true
 
 [[files]]
@@ -26,13 +26,23 @@ hash = "244851accce365ef4c71257e3fcc69c0cf11f58babacc353e0d0dece6454928a"
 preserve = true
 
 [[files]]
+file = "config/continuity.json"
+hash = "cabe00d1fd6091202d1180bd86d31bca69a5999a43317c3a77aea94da4f76016"
+preserve = true
+
+[[files]]
+file = "config/fwa.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+preserve = true
+
+[[files]]
 file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "259c49dcf91ad30e03cb53c53651913d8c225209204029a44a5ed8cb66d9b4c1"
+hash = "138d9cb703b373d4a6317a92169fd59d16d9c34430297b94df070ffa83e42634"
 preserve = true
 
 [[files]]
@@ -41,13 +51,48 @@ hash = "c90120d753d27342a0d27a76916b314ebff34790d09112e259a13816f25e9249"
 preserve = true
 
 [[files]]
-file = "config/replaymod.json"
-hash = "da659a1ea97aeeb8f8f7f9fcfc6d3a3a0f4a802407ec0fb7bf9663bb6eae3618"
+file = "config/notenoughanimations.json"
+hash = "9d0a6c34f46ee9860b679679390c3b5fd210b27bd59bcec56a0153622b3d9966"
 preserve = true
 
 [[files]]
-file = "config/resourcepackoverrides.json"
-hash = "1a22b2f3a4f584a38957ac81573232eff53669739fff6c67c3d6d6d6949c6f32"
+file = "config/packed_packs/__version.json"
+hash = "53d0bd0d7dcc4f7d177829026f9f473fd8a5b5cd328c483a883de9a70ba33f1f"
+preserve = true
+
+[[files]]
+file = "config/packed_packs/config.json"
+hash = "78b9c5db7178a7047cef35be21db625b38ea210af1308f6c1c33077c05fc75d0"
+preserve = true
+
+[[files]]
+file = "config/packed_packs/config.meta.json"
+hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
+preserve = true
+
+[[files]]
+file = "config/packed_packs/preferences.properties"
+hash = "f0ba853f865de542e6e6891b069aab9479770be51bbd1551d784561d1a84e7bc"
+preserve = true
+
+[[files]]
+file = "config/particlerain/config.json"
+hash = "46dc7161caf52922f533a6ca1c6ce3f48e1c473bdc1eb034a39afb4496ee0f1e"
+preserve = true
+
+[[files]]
+file = "config/particlerain/particles.json"
+hash = "215c5edce1dcab2452d64af2c718bcc2ccc71b77d98322a46ab3e0f4113a250d"
+preserve = true
+
+[[files]]
+file = "config/reimagined-intro.json"
+hash = "6b1a61e275a5458c92244039d5047aea00c6a54e5baddc674196f533b0f9f03c"
+preserve = true
+
+[[files]]
+file = "config/replaymod.json"
+hash = "da659a1ea97aeeb8f8f7f9fcfc6d3a3a0f4a802407ec0fb7bf9663bb6eae3618"
 preserve = true
 
 [[files]]
@@ -62,17 +107,7 @@ preserve = true
 
 [[files]]
 file = "config/sodium-extra-options.json"
-hash = "b2e57fb240d03fa711a065c8659689cfa72b31a684ebffacda9808860a89fbaa"
-preserve = true
-
-[[files]]
-file = "config/sodium-extra.properties"
-hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
-preserve = true
-
-[[files]]
-file = "config/sodium-mixins.properties"
-hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+hash = "d68fe1df7e448ad9cd4e8acc2be5f4417b1481397dc1f3fe447a1f511eed7de4"
 preserve = true
 
 [[files]]
@@ -296,13 +331,13 @@ hash = "4e2db1332578f5a5f3c2286f088d784e458cd6c816d6e7f9ca7080ba42cf9b62"
 metafile = true
 
 [[files]]
-file = "mods/replaymod.pw.toml"
-hash = "7c054736e7ca81657ec4bb23097c4c66d2f2870dfe1793a40fd41f9d908b5094"
+file = "mods/reimagined-intro.pw.toml"
+hash = "e67f5a69358aff3f2fc741d24120ca031958128af47dd29b780e432ab4f8f066"
 metafile = true
 
 [[files]]
-file = "mods/resource-pack-overrides.pw.toml"
-hash = "85a5ed322f547de3413ed6944f2a09ab53abb6db323f00c42ee13c6e2f391fb4"
+file = "mods/replaymod.pw.toml"
+hash = "7c054736e7ca81657ec4bb23097c4c66d2f2870dfe1793a40fd41f9d908b5094"
 metafile = true
 
 [[files]]
@@ -366,14 +401,14 @@ hash = "1113d43c39a9866252a83ee50d16aa3ce6fcf749acd84d58b05ca09eba4d187b"
 metafile = true
 
 [[files]]
-file = "mods/yosbr.pw.toml"
-hash = "649c259a4777ba1b544b69d04a79f2b1b0e1a3c520033cc86a3c14d5fa53564a"
-metafile = true
-
-[[files]]
 file = "mods/zoomify.pw.toml"
 hash = "0d3405e537262b4afe76df6c9a884d1a7acbf5b6152109f4cc14b76a3551af7b"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "393f78a5a2cac22e021378fcf4584928b6ca791ec37702f16b44de1660904ce8"
+preserve = true
 
 [[files]]
 file = "resourcepacks/cobweb-outline.pw.toml"

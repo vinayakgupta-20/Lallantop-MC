@@ -1,0 +1,38 @@
+{
+  "rain": {},
+  "vertical_fog_after_rain": {
+    "enabled": false
+  },
+  "splatter": {},
+  "skittering_dust": {
+    "enabled": false
+  },
+  "smoke": {
+    "enabled": false
+  },
+  "heavy_snow": {},
+  "vertical_fog": {
+    "enabled": false
+  },
+  "streak": {
+    "enabled": false
+  },
+  "fog_after_rain": {
+    "enabled": false
+  },
+  "shrub": {
+    "enabled": false
+  },
+  "ripple": {},
+  "snow": {},
+  "heavy_rain": {},
+  "dust": {
+    "enabled": false
+  },
+  "dust_haze": {
+    "enabled": false
+  },
+  "fog": {
+    "enabled": false
+  }
+}
