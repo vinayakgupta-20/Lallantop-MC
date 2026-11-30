@@ -1,3 +1,4 @@
+version:4671
 enableVsync:false
 fov:0.625
 fovEffectScale:0.0
@@ -116,4 +117,7 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_key.reimagined-intro.replay_intro:key.keyboard.unknown
+key_key.reimagined-intro.open_options:key.keyboard.unknown
+key_key.reimagined-intro.open_packs:key.keyboard.unknown
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
