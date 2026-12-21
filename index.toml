@@ -1,8 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CREDITS.md"
+hash = "3ca9fb12345b98c5656249c2c107df24e432b1cc8929733442163784b02e1c75"
+
+[[files]]
+file = "LICENSE.md"
+hash = "3c7446bc957a473dac855d18bd9f63a9fde012540969606cc10198d677dee18e"
+
+[[files]]
 file = "Lallantop MC.png"
 hash = "f4035d5b6dff9ac958b371a12bb95baf9523d0ba3e7d6ab166b44bcfd11d581f"
+
+[[files]]
+file = "README.md"
+hash = "595e0747e6335abeea3073063f2f4e9dbddbedddde6cf4a9960317757f430bcc"
 
 [[files]]
 file = "config/appleskin.json5"
@@ -91,7 +103,7 @@ preserve = true
 
 [[files]]
 file = "config/reimagined-intro.json"
-hash = "6b1a61e275a5458c92244039d5047aea00c6a54e5baddc674196f533b0f9f03c"
+hash = "f6cc6108a76715f36621513a3dea355ae4db4fe7a684f26ba85372c2a0dae8b9"
 preserve = true
 
 [[files]]
@@ -411,7 +423,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "5a615a2396dc2160402cd9d6d8a9c1edca8d98e10e7a871ba91c3034e2f1e556"
+hash = "8f8348c936c6208c7b76435a8f1e4122ac594926908e0d574b7fd6511f1d8efe"
 preserve = true
 
 [[files]]
