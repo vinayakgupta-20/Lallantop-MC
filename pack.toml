@@ -1,12 +1,12 @@
 name = "Lallantop MC"
 author = "Vinayak Gupta"
-version = "1.0.0"
+version = "1.0.0+1.21.11"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0c1a804e782b1f3c521a2658b77507d874c84cf86321031a1f3968d3955ef141"
+hash = "7a741cba0a7951f15ea4b0673713c55b29689f006dff37cec884d8dc43f7995b"
 
 [versions]
 fabric = "0.20.1"

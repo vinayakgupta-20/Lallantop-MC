@@ -1,13 +1,13 @@
 name = "Crosshair Addons Public"
-filename = "CrosshairAddons-2.2.2+1.21.11.jar"
+filename = "CrosshairAddons-2.2.3+1.21.11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/QrKEZXN9/versions/MVhSfA50/CrosshairAddons-2.2.2%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/QrKEZXN9/versions/Os9TXJbv/CrosshairAddons-2.2.3%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "e30940cf71874eb1b1789e516c5f422adba050e3aeba68b0d195234da1f1644167092c11cd1763f39e11fd6d7120431953a34cea97042957925e9762751e30fb"
+hash = "b1d5f8dcf0fe6efd0c8a57b39ad4224fe8759188d246e94556e5b5fc7b57e3de78d54970de18e39a5e683d34f4a39a791af21047a6377f4885581eeff09b451a"
 
 [update]
 [update.modrinth]
 mod-id = "QrKEZXN9"
-version = "MVhSfA50"
+version = "Os9TXJbv"

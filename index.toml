@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "Lallantop MC.png"
+hash = "f4035d5b6dff9ac958b371a12bb95baf9523d0ba3e7d6ab166b44bcfd11d581f"
+
+[[files]]
 file = "config/appleskin.json5"
 hash = "b6c99dcae9f2221022db7476f2148c126ed871e3c976e62c3f98784081b35dc0"
 preserve = true
@@ -152,7 +156,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "a06ef129798265e0d7249426fb0ed5c506725b0460dc3dfdb975b8978480895e"
+hash = "1c4e3192b8771992a47800cf297db5cfb2618d00ce4efe216bbcbc4ef4f07115"
 metafile = true
 
 [[files]]
@@ -177,7 +181,7 @@ metafile = true
 
 [[files]]
 file = "mods/consumableoptimizer.pw.toml"
-hash = "8a45a4fd0d0c8e9e0c4a80b7ec80822ea2396d5dc3acd25cc249a1496f56f1fc"
+hash = "b2b20586c0b60dfcf75a1c534309e7cbcf6ac991c5ed9d05ec767914e420c3f7"
 metafile = true
 
 [[files]]
@@ -192,7 +196,7 @@ metafile = true
 
 [[files]]
 file = "mods/crosshair-addons-public.pw.toml"
-hash = "af1d05c9f7f218ccc014257f74b93ce5278573598de1c8c3c28a5b2c6336349a"
+hash = "c915948fb8147e66c9203ea5473b036d71108805b741a1e765ca190135727a06"
 metafile = true
 
 [[files]]
@@ -202,27 +206,27 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "971754d1ee5bc65d7994b33c9fe6f9c709abba2a08b960d5848f4993e02575fe"
+hash = "078c4a833efc727cbb738625e3c0246a43684f372471e970becef45338cb04c8"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "9bd274068b4702ef9cb866bbfd7868f750ca0893853c3e7ac33234d46f6f2ce6"
+hash = "d1386f07dbb27ddc1d507772e7618dd40cbbdb2bfc08400049608e939ea3e034"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "419db785ae78b6e8aac09b8e72a082dfe4be14ba86a661f3d4457e9d0e2cc9eb"
+hash = "5b713faa1e519384c27c63eb116af2f71775efde195d3e52da129e2b439e6a04"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "0c2a00cdbcf84f32ed8c6232e94cadb586bf1280d6b922818db808c16c6d8a77"
+hash = "2344610cf27ef03c56735743cc94ad46ea6088baa69b9474d37557f2df0c404d"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -232,12 +236,12 @@ metafile = true
 
 [[files]]
 file = "mods/fwa.pw.toml"
-hash = "552202678da8fdd57e43fbb5782e3be00dfd89ac24fc27454ccf138474adfe19"
+hash = "f726be900f54a8886c8bf7b223ff6ccb5c7cf98df951a4ec43b19697bcc36ba5"
 metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "9cb9fbb7431ed58a8bb7bf25d1b9fcc8706fc57400db7acffef06e25971552fa"
+hash = "e54161378bec6b190aa9239faef55f85f52d8f83e088785ebb1d824617c678eb"
 metafile = true
 
 [[files]]
@@ -277,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "85b7612aaf49e6c2eac33697e6d909f2e94adadc50d0bc706d9a552a0ac95d51"
+hash = "36ea33b64dfa96d2cec992c7f6f25008f5786f3ebfbfa27774c4422192f890f2"
 metafile = true
 
 [[files]]
@@ -292,7 +296,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "956d704def3ad330245d1f25a62b06a1200dbd3559eae43b06e8b70ae51a2b17"
+hash = "c7c6228150f711b960ed0c81f6f46319b5ebd0a9626c56de1175c81b2fb26fca"
 metafile = true
 
 [[files]]
@@ -302,7 +306,7 @@ metafile = true
 
 [[files]]
 file = "mods/packed-packs.pw.toml"
-hash = "30d23463eaea59717dae5c8fb84ed14cf9debc6595ec6c7090ade2631d17a5ff"
+hash = "135593498d2526fff5a04edf640b4c40339ae75719674033924b19774c6cab3d"
 metafile = true
 
 [[files]]
@@ -317,7 +321,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "75a158dfb967e78341deb566df52725e412bc7ed228a0e9b98e3ec942df0ff0b"
+hash = "723baeb5292f8cf8ea1fd6a53241fdf222ffa01ab360f8fe32ddd406a69627d6"
 metafile = true
 
 [[files]]
@@ -327,7 +331,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "4e2db1332578f5a5f3c2286f088d784e458cd6c816d6e7f9ca7080ba42cf9b62"
+hash = "fe5197c1ff93667ad71cfe1e49bae3815b27b2a2e2c68a23911ccc0fcde8e0d4"
 metafile = true
 
 [[files]]
@@ -367,7 +371,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "f388de17cb0abf1fe6d64b89c03914cbbe60327c6eb8eddc144ebb94a2c52fbb"
+hash = "a26c6b98fc0b7acc85eb375f9e0290d47f1a2044a16dde8df98337c2c50d33bd"
 metafile = true
 
 [[files]]
@@ -377,12 +381,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "2b76f879529feaf1b1b608c4c5d238359aebc2a2708e19911565518918ffd213"
+hash = "9677a789e5a64f3ce2a64f29981f8953e9044bba8dcde37190fed40854585113"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "605d4ac82209c93741fae80b5bc07cae82be0c348187aeb30cbba4809eb88268"
+hash = "e3e3f0682b5f1fcd32fc8dea2b6f7da7aca9dfcee5855bd76afd017051b247a3"
 metafile = true
 
 [[files]]
@@ -392,7 +396,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "7a728ae2e51d9835dec4256853987f6001b28f7e7ad0d468bfb2fa2377c7311f"
+hash = "4e8d05a6fbcbde04211b972aee10490d2503375a5461dce8f30ea616f30848b1"
 metafile = true
 
 [[files]]
@@ -417,7 +421,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/default-dark-mode.pw.toml"
-hash = "48778fd93fee7e0f452548a6aa8d8533bf6d69d12a4a3d97a8f6db846f0738d8"
+hash = "36f0ac8f59d4829156bcff159017042855b8283150e04005bb99253c03598c8d"
 metafile = true
 
 [[files]]
@@ -462,7 +466,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/small-held-items.pw.toml"
-hash = "7cbe32929d0470f7514c1b059fa7b1754529b4e9274b3c7517b9f5de1f35f958"
+hash = "de49c09ce77cfaf212874c5e3006e869d3937ac809a79e661405df48d6624ef5"
 metafile = true
 
 [[files]]

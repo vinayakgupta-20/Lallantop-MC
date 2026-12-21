@@ -1,13 +1,13 @@
 name = "WalksyLib"
-filename = "WalksyLib-2.0.7+1.21.11.jar"
+filename = "WalksyLib-2.0.10+1.21.11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7P86n6Vg/versions/7pwCPwap/WalksyLib-2.0.7%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/7P86n6Vg/versions/EsSAFTwv/WalksyLib-2.0.10%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "4eecf7f75fab8fe2d4942c041fe587edfe1c45d372b5050f52e753225eba9aa67d3dc090e94d3e9d1b9cba7bc3f49bd80896c9b240d82b79ea63cceb1a3073b6"
+hash = "8304f591f865d732db5dbb6918432816fa41f74be4026238efaff4506fc1c3da6bb905bd6b4ad80e134b3ddb9c0e4b19e74ef0c44d2c26862d41a745d31b1363"
 
 [update]
 [update.modrinth]
 mod-id = "7P86n6Vg"
-version = "7pwCPwap"
+version = "EsSAFTwv"
