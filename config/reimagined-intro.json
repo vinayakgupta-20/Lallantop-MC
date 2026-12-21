@@ -1,6 +1,6 @@
 {
   "enableIntro": true,
-  "introVolume": 1.0,
+  "introVolume": 0.5,
   "enableTitleScreenLoop": true,
   "showSkipPrompt": false,
   "showOptionsButton": false,
