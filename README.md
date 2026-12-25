@@ -10,7 +10,7 @@
     
 - **Animations & Visuals:** Brings smoother movement and clean textures with Fresh Animations, Fresh Animations Player Extensions, Not Enough Animations, Fancy World Animations, Continuity, Visual Armor Trims, Default Dark Mode, Fluffy Fancy Clouds, Fast Better Grass, and Emissive Glowing Ores.
     
-- **SMP Quality of Life:** Comes with Simple Voice Chat, Replay Mod, Shulker Box Tooltip, Lamb Dynamic Lights, Zoomify, Better TAB, More Chat History, etc.
+- **SMP Quality of Life:** Comes with Simple Voice Chat, Flashback, Shulker Box Tooltip, Lamb Dynamic Lights, Zoomify, Better TAB, More Chat History, etc.
     
 
 ## Pre-Configured & Ready
@@ -54,6 +54,7 @@ This repository uses Git branches to maintain separate Minecraft versions using 
 | **Branch** | **Minecraft Version** | **Loader** | **Status**        |
 | ---------- | --------------------- | ---------- | ----------------- |
 | `1.21.11`  | `1.21.11`             | Fabric     | Active            |
+| `26.1.2`           | `26.1.2`                      | Fabric           | Active                  |
 | `26.2`     | `26.2`                | Fabric     | Active            |
 | `26.3`     | `26.3`                | Fabric     | Active            |
 | `26.4.1`   | `26.4.1`                | Fabric     | Active |

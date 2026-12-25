@@ -43,8 +43,8 @@
 | [Particle Rain](https://modrinth.com/mod/particle-rain)                                  | PigCart                            | `MIT`                      |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options)                 | FlashyReese                        | `MIT`                      |
 | [Reimagined Intro v4](https://modrinth.com/mod/reimagined-intro)                         | NoobTrieu                          | `MIT`                      |
-| [ReplayMod](https://modrinth.com/mod/replaymod)                                          | Johni0702                          | `GPL-3.0-or-later`         |
-| [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer)                          | LGatodu47                          | `MIT`                      |
+| [Flashback](https://modrinth.com/mod/flashback)                                          | Moulberry                          | `All Rights Reserved`         |
+| [Screenshot Gallery](https://modrinth.com/mod/screenshot-gallery)                          | Hicham                          | `All Rights Reserved`                      |
 | [Shield Fixes](https://modrinth.com/mod/complete-shield-fixes)                           | OutcastMaya, Walksy                | `MIT`                      |
 | [Shield Statuses](https://modrinth.com/mod/shield-statuses)                              | Walksy, OutcastMaya                | `MIT`                      |
 | [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip)                        | MisterPeModder                     | `MIT`                      |

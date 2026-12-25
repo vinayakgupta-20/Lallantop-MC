@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "3ca9fb12345b98c5656249c2c107df24e432b1cc8929733442163784b02e1c75"
+hash = "f61ad7cb63d42fbaf0d00ef30ea34dfdedc09a9f79bdd46a2943daee93a557db"
 
 [[files]]
 file = "LICENSE.md"
@@ -14,7 +14,7 @@ hash = "f4035d5b6dff9ac958b371a12bb95baf9523d0ba3e7d6ab166b44bcfd11d581f"
 
 [[files]]
 file = "README.md"
-hash = "77a7aea4b33056f24a546d8039b1e220e7b8061fb2c28fc7389698213828b2b3"
+hash = "51a0450ac6d914b96cfd266fcab29b77ddcf5262ee3927286e66933aed9dc0c1"
 
 [[files]]
 file = "config/appleskin.json5"
