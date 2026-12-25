@@ -67,8 +67,12 @@ hash = "c90120d753d27342a0d27a76916b314ebff34790d09112e259a13816f25e9249"
 preserve = true
 
 [[files]]
+file = "config/modmenu.json"
+hash = "7ad216f163f53a301263fb75466203416e41bc250aaaf19a299bd4e05496b841"
+
+[[files]]
 file = "config/notenoughanimations.json"
-hash = "9d0a6c34f46ee9860b679679390c3b5fd210b27bd59bcec56a0153622b3d9966"
+hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 preserve = true
 
 [[files]]
@@ -103,7 +107,7 @@ preserve = true
 
 [[files]]
 file = "config/reimagined-intro.json"
-hash = "f6cc6108a76715f36621513a3dea355ae4db4fe7a684f26ba85372c2a0dae8b9"
+hash = "6dff9a4cc28dbf615b0db142d40b5c71d304432208c55a5c21509b162abafbf1"
 preserve = true
 
 [[files]]
@@ -130,6 +134,10 @@ preserve = true
 file = "config/sodium-options.json"
 hash = "8c956cb5d325486374d15a569d4a7818128cd3185cec68d49a57a5f1df8cf4b9"
 preserve = true
+
+[[files]]
+file = "intros/dungeons_2.zip"
+hash = "55e73d54c84f68a68d55a788c5eb3c279aa3ccd489c86c2c27d1e6e744ebaf0c"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -423,7 +431,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "adfb464ff383404b622bcc70c276d01e5c549698bb7ce72c69a5e5cf87929b5a"
+hash = "cca34fa83e26ac015b989fdb254a3b041b4898b5e230cff040cc82bba56c48e6"
 preserve = true
 
 [[files]]
@@ -438,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/emissive-glowing-ores.pw.toml"
-hash = "2dad2dbe8dad62ef058cb1c0d7053858d1e40fa073a8710fc497d0b5a8cf4871"
+hash = "fb4bd6531ffa5ba5524f752ac5e5e2c8738533decfae1e280757c68eb56cd0ec"
 metafile = true
 
 [[files]]
@@ -463,7 +471,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
+hash = "89c0ced778dd2fa228852969a97a6226baeca5de764d3b290ec247e0b154548f"
 metafile = true
 
 [[files]]

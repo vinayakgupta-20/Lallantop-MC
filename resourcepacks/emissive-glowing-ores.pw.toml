@@ -1,13 +1,13 @@
 name = "Emissive Glowing Ores"
-filename = "Emissive Glowing Ores (26.3).zip"
+filename = "Emissive Glowing Ores (26.4).zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/k79JoCCw/versions/TFgRZNtw/Emissive%20Glowing%20Ores%20%2826.3%29.zip"
+url = "https://cdn.modrinth.com/data/k79JoCCw/versions/pDhnndyp/Emissive%20Glowing%20Ores%20%2826.4%29.zip"
 hash-format = "sha512"
-hash = "a8b035c4f8f04c6b934c54df9a0a2a2a8a1ce6dd5f9ddb0857ae502d167ea810d536d43430f986b38ad16358044c24e05e785538a18e3ac033b1e0262fd1be7b"
+hash = "aa42b80606f6909964a25df0c2b52550705faba1ea4c200d89ee765a8cfcbbaf46afc95ca6d2255f5551a22def27f7e35f2b0fcc657512e74b12014ee09040da"
 
 [update]
 [update.modrinth]
 mod-id = "k79JoCCw"
-version = "TFgRZNtw"
+version = "pDhnndyp"
