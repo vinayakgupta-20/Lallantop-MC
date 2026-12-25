@@ -47,6 +47,11 @@ hash = "cabe00d1fd6091202d1180bd86d31bca69a5999a43317c3a77aea94da4f76016"
 preserve = true
 
 [[files]]
+file = "config/flashback/flashback.json"
+hash = "4a16fe6ecf3986c74f5373b9d97e5db393851b88ab863ed1ed6d1f68eb410d09"
+preserve = true
+
+[[files]]
 file = "config/fwa.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 preserve = true
@@ -69,6 +74,7 @@ preserve = true
 [[files]]
 file = "config/modmenu.json"
 hash = "7ad216f163f53a301263fb75466203416e41bc250aaaf19a299bd4e05496b841"
+preserve = true
 
 [[files]]
 file = "config/notenoughanimations.json"
@@ -108,11 +114,6 @@ preserve = true
 [[files]]
 file = "config/reimagined-intro.json"
 hash = "6dff9a4cc28dbf615b0db142d40b5c71d304432208c55a5c21509b162abafbf1"
-preserve = true
-
-[[files]]
-file = "config/replaymod.json"
-hash = "da659a1ea97aeeb8f8f7f9fcfc6d3a3a0f4a802407ec0fb7bf9663bb6eae3618"
 preserve = true
 
 [[files]]
@@ -255,6 +256,11 @@ hash = "816b735b2ad505476201800a99f527e61b392b712b9d20ca9edcce05f412fe87"
 metafile = true
 
 [[files]]
+file = "mods/flashback.pw.toml"
+hash = "db72954a4892acfbd63e8602b533eee1f55e584c7e5c29e820a398a65b5d6525"
+metafile = true
+
+[[files]]
 file = "mods/fwa.pw.toml"
 hash = "f726be900f54a8886c8bf7b223ff6ccb5c7cf98df951a4ec43b19697bcc36ba5"
 metafile = true
@@ -357,11 +363,6 @@ metafile = true
 [[files]]
 file = "mods/reimagined-intro.pw.toml"
 hash = "e67f5a69358aff3f2fc741d24120ca031958128af47dd29b780e432ab4f8f066"
-metafile = true
-
-[[files]]
-file = "mods/replaymod.pw.toml"
-hash = "7c054736e7ca81657ec4bb23097c4c66d2f2870dfe1793a40fd41f9d908b5094"
 metafile = true
 
 [[files]]
