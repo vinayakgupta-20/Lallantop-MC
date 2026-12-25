@@ -1,0 +1,13 @@
+name = "Screenshot Gallery"
+filename = "screenshotgallery-fabric-2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IhVCYgCW/versions/tybffZ0y/screenshotgallery-fabric-2.1.jar"
+hash-format = "sha512"
+hash = "53806cc9361b37ec13b62c6dd1a73f2bce0c3a23f1d351d727d081d3005b40d9bea55ad0194298b333d5984b93f835ec618b6b1ab6caa768a757d35602a8e720"
+
+[update]
+[update.modrinth]
+mod-id = "IhVCYgCW"
+version = "tybffZ0y"

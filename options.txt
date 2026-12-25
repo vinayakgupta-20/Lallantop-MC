@@ -120,4 +120,5 @@ key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.reimagined-intro.replay_intro:key.keyboard.unknown
 key_key.reimagined-intro.open_options:key.keyboard.unknown
 key_key.reimagined-intro.open_packs:key.keyboard.unknown
+key_key.screenshotgallery.open_gallery:key.keyboard.unknown
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown

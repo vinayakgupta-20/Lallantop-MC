@@ -14,7 +14,7 @@ hash = "f4035d5b6dff9ac958b371a12bb95baf9523d0ba3e7d6ab166b44bcfd11d581f"
 
 [[files]]
 file = "README.md"
-hash = "595e0747e6335abeea3073063f2f4e9dbddbedddde6cf4a9960317757f430bcc"
+hash = "77a7aea4b33056f24a546d8039b1e220e7b8061fb2c28fc7389698213828b2b3"
 
 [[files]]
 file = "config/appleskin.json5"
@@ -357,8 +357,8 @@ hash = "7c054736e7ca81657ec4bb23097c4c66d2f2870dfe1793a40fd41f9d908b5094"
 metafile = true
 
 [[files]]
-file = "mods/screenshot-viewer.pw.toml"
-hash = "f6581570660de49c7f5dedf949332869017997957cacb906925aadc5779f6eed"
+file = "mods/screenshot-gallery.pw.toml"
+hash = "93ad419103e6556312410d5a03fa6ff7093d1ae949a8ce89ff1cba147bafcf43"
 metafile = true
 
 [[files]]
@@ -423,7 +423,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8f8348c936c6208c7b76435a8f1e4122ac594926908e0d574b7fd6511f1d8efe"
+hash = "adfb464ff383404b622bcc70c276d01e5c549698bb7ce72c69a5e5cf87929b5a"
 preserve = true
 
 [[files]]
