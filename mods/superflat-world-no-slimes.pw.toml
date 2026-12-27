@@ -1,13 +1,13 @@
 name = "Superflat World No Slimes"
-filename = "superflatworldnoslimes-26.1.2-3.8.jar"
+filename = "superflatworldnoslimes-26.2.0-3.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7lrBqj5C/versions/wiYWQtnI/superflatworldnoslimes-26.1.2-3.8.jar"
+url = "https://cdn.modrinth.com/data/7lrBqj5C/versions/U2qBVy09/superflatworldnoslimes-26.2.0-3.7.jar"
 hash-format = "sha512"
-hash = "274b2020d47d10dd26286f11354decb63b7f43ec13efb191a49819906a38d6daae0479c196601d303d8c98cea8be688bfa2c721e709b0837300063c6592a0e44"
+hash = "aa1bb75ab8847fb83a038e643ff26db2fca7083262ff5b18b3ab32b39f87414433b624c5b5c8511bc5e809079857c07f1c55fd31c15285b3d089a089efb1d989"
 
 [update]
 [update.modrinth]
 mod-id = "7lrBqj5C"
-version = "wiYWQtnI"
+version = "U2qBVy09"

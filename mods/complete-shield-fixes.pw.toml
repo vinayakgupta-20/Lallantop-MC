@@ -1,13 +1,13 @@
 name = "Shield Fixes"
-filename = "ShieldFixes-2.1.0+26.1-26.1.2.jar"
+filename = "ShieldFixes-2.1.0+26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/HfLFMeJe/versions/MSyKcCkz/ShieldFixes-2.1.0%2B26.1-26.1.2.jar"
+url = "https://cdn.modrinth.com/data/HfLFMeJe/versions/iSy9AEAS/ShieldFixes-2.1.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "0ed75225f1256bf45585a533eeaefa3074016bcb8437791c4d28e940d807de9f88477a89d2202f1c24e46e807b71329a60ce350f6ce017ea2eba69ff3efe3b36"
+hash = "d34c6af78726afb890cb5135a51ff361c5cb8646db9a64967a7b6f49b15a8e561fb26dd83170e57f21c1e4a62cb28597272e37e117147a50cde16de49864fab5"
 
 [update]
 [update.modrinth]
 mod-id = "HfLFMeJe"
-version = "MSyKcCkz"
+version = "iSy9AEAS"
