@@ -1,13 +1,13 @@
 name = "Combat Hitboxes"
-filename = "combat-hitbox-1.0.10.jar"
+filename = "combat-hitbox-1.0.11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/geGZinIB/versions/xDTFU0cD/combat-hitbox-1.0.10.jar"
+url = "https://cdn.modrinth.com/data/geGZinIB/versions/qa7qYb0J/combat-hitbox-1.0.11.jar"
 hash-format = "sha512"
-hash = "b2a3ef56a8c44f5d86165175a6c1a78a7c7b7897c526da53624ebd811500242009275eb03be67d35a81013034539381c48ac7c8aa9ddf18c727b2d2bd603acad"
+hash = "459a2f5002332aea2d05c0457fcaa83bc88e2d2fcda81a674be7961c71692d68d354b447fd968785e34d9c8872af8f75120bd6dda3affa4ee535a303da76338c"
 
 [update]
 [update.modrinth]
 mod-id = "geGZinIB"
-version = "xDTFU0cD"
+version = "qa7qYb0J"

@@ -1,13 +1,13 @@
 name = "Consumable Optimizer"
-filename = "ConsumableOptimizer-2.2.4+1.21.11.jar"
+filename = "ConsumableOptimizer-2.2.4+26.1-26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4alTd2ag/versions/enCy1rFC/ConsumableOptimizer-2.2.4%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/4alTd2ag/versions/g3PK1xPQ/ConsumableOptimizer-2.2.4%2B26.1-26.1.2.jar"
 hash-format = "sha512"
-hash = "78b99894429e8ccb43e29bbb4ca53de578cd8e6bed2f8a5b131574fcae302401cfc08b5c8ea528bb57e46bb5fadf5674c686157e69174ef0d35cd95d02ff29d5"
+hash = "8492caecdceab5e7b83e055f3c928bf86ab8941dc35927312330941573ef35164e1baf15107f5f12d72d4744cbe49e685b2d2fe60d587aa14dec4199497e3e79"
 
 [update]
 [update.modrinth]
 mod-id = "4alTd2ag"
-version = "enCy1rFC"
+version = "g3PK1xPQ"

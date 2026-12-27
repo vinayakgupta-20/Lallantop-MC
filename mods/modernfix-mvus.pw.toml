@@ -1,13 +1,13 @@
 name = "ModernFix-mVUS"
-filename = "modernfix-5.26.3-build.2.jar"
+filename = "modernfix-fabric-5.29.1-build.2+mc26.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/QrRIY2rV/modernfix-5.26.3-build.2.jar"
+url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/nQJGvgw7/modernfix-fabric-5.29.1-build.2%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "81c991b1ab4e13a68cf79c25cd39cd3073348907ec002745c030d6a5d26fe5abd6eab1d35325e66acccdada2b78786c742581bd92e4e8ad9f3a424a0e98fe006"
+hash = "e46cbf6bad4c95ca7460a9815204f14b321cabc0e93fa4f84629effeb3c8757f9523170ad31bc97e28e721c498e4168acd519fd749b8584edfb3182882674560"
 
 [update]
 [update.modrinth]
 mod-id = "TjSm1wrD"
-version = "QrRIY2rV"
+version = "nQJGvgw7"

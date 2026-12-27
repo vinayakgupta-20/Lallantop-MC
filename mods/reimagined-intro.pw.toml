@@ -1,13 +1,13 @@
 name = "Reimagined Intro v4"
-filename = "reimagined-intro-fabric-1.21.11-4.0.0.jar"
+filename = "reimagined-intro-fabric-26.1.2-4.1.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/BsnF5g7E/versions/ot64jWoj/reimagined-intro-fabric-1.21.11-4.0.0.jar"
+url = "https://cdn.modrinth.com/data/BsnF5g7E/versions/8NvjGpbq/reimagined-intro-fabric-26.1.2-4.1.0.jar"
 hash-format = "sha512"
-hash = "71752eba9ae522bcad706fe0d0bda8a9c8f22265e9f6fb8bfd14585ec457db0c5cff4aa78498762f92b17f31c1f25559c2e154ab68bf0c99d5eebc4174f8c5a7"
+hash = "f66cfc2529e8b394d907826e5d43943fd675c759cf348bcb2361e1d00bbf7cbbb77f10e79b8e035157ce8a8f85ff5a47bc52c25b6ccbd4d45cb63a0bc60f81eb"
 
 [update]
 [update.modrinth]
 mod-id = "BsnF5g7E"
-version = "ot64jWoj"
+version = "8NvjGpbq"

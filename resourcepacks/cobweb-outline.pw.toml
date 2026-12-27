@@ -3,11 +3,11 @@ filename = "Cobweb Outline.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/akF2aZYV/versions/Mfaof7FJ/Cobweb%20Outline.zip"
+url = "https://cdn.modrinth.com/data/akF2aZYV/versions/BbLdK6ne/Cobweb%20Outline.zip"
 hash-format = "sha512"
 hash = "1775bde4a5112a6a311305d1621da6295d23cc89f537d078fc50f50909d6b21e0d7cadb9f006123e6615f512ab75f65d17ad4a12dc257183127b570d9cc1741e"
 
 [update]
 [update.modrinth]
 mod-id = "akF2aZYV"
-version = "Mfaof7FJ"
+version = "BbLdK6ne"
