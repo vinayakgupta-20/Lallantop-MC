@@ -1,13 +1,13 @@
 name = "Flashback"
-filename = "Flashback-0.43.6-for-MC26.2.jar"
+filename = "Flashback-0.50.0-for-MC26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4das1Fjq/versions/Um7qd3Na/Flashback-0.43.6-for-MC26.2.jar"
+url = "https://cdn.modrinth.com/data/4das1Fjq/versions/U1mfuj15/Flashback-0.50.0-for-MC26.3.jar"
 hash-format = "sha512"
-hash = "e8421105bd85ba28b9986d26dace7a29d340872796a5d9709cbc28c6c82263765fe6dac5d21f3b4f357c0f1d571d57eede104d69d5768b8809325cb54a75f946"
+hash = "0b1aec8e2374a026f9066f4fd3d296e291223a49b5f5c4b9472ddf9fdfb2e92f13f278b8af70c25456ff57ce96606b3c53ef03b8c15a7de32c31c7aa1c16606a"
 
 [update]
 [update.modrinth]
 mod-id = "4das1Fjq"
-version = "Um7qd3Na"
+version = "U1mfuj15"

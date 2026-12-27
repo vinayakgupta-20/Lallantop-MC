@@ -1,13 +1,13 @@
 name = "BactroMod"
-filename = "bactromod-3.9.jar"
+filename = "bactromod-4.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/2Ok6dkOD/versions/XDLTTpd5/bactromod-3.9.jar"
+url = "https://cdn.modrinth.com/data/2Ok6dkOD/versions/3HclCtrq/bactromod-4.2.jar"
 hash-format = "sha512"
-hash = "165c78bf524be0074ca10f02c74b4bbc216d919de88626741a2ca69befcf3b199118daef63c4b0812e4b6c3c174b375c7f20248c95a3ae2cdb2b84fa6b565da4"
+hash = "b0313ce1a7808c7c1bac8c4468cbf6f2ab1eea9e2a22a62e7cdb64dab8a01e91d9a1c8eed95394e80397a32bd69d4d8fae0cc77f3fad71df16ceeb0635a6be95"
 
 [update]
 [update.modrinth]
 mod-id = "2Ok6dkOD"
-version = "XDLTTpd5"
+version = "3HclCtrq"

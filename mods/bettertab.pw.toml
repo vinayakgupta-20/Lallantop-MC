@@ -1,13 +1,13 @@
 name = "Better Tab"
-filename = "bettertab-2.2.1+26.2.jar"
+filename = "bettertab-2.3.0+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/OSMu7zRz/versions/4C7vJeTJ/bettertab-2.2.1%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/OSMu7zRz/versions/oOUd5fkv/bettertab-2.3.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "010334d01643485ce701de7b576e8d0d2fc545a61c79011f86c25670dac1dfd03b37f67dbcf9b049e5ee6c694d88be2c835756cfbd64c699347156c5ddc757c9"
+hash = "3fd073e442a7af13b2ca09d111d2631ecf4e7fdfe8a0b1f62a8714f579bd139166f73e79a9cbac98ce52a392c11efa2c8210caffbbc9a7d826161d23c6bbdac6"
 
 [update]
 [update.modrinth]
 mod-id = "OSMu7zRz"
-version = "4C7vJeTJ"
+version = "oOUd5fkv"

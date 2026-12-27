@@ -3,11 +3,11 @@ filename = "screenshotgallery-fabric-2.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/IhVCYgCW/versions/2ufavrg0/screenshotgallery-fabric-2.1.jar"
+url = "https://cdn.modrinth.com/data/IhVCYgCW/versions/Kt0Rt2vI/screenshotgallery-fabric-2.1.jar"
 hash-format = "sha512"
-hash = "bdd06fcc87adb78cc673bedb7e5dadeeb9510a548b8877a6de1095d1f50f7a189cd06c13cd0cfa037790bee73331856bfb132da16c68c0f2cf50cf79f785aad5"
+hash = "2b5e57f3c57841b9a6e851933aac70bf7f7ba0dc357cf8795b6162b8697f3c1b5da79bc0f9abf81e87ca5a36cdd3324ac868ff338025c7621c74929c7cd834dd"
 
 [update]
 [update.modrinth]
 mod-id = "IhVCYgCW"
-version = "2ufavrg0"
+version = "Kt0Rt2vI"
